@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import {after, before, test} from 'node:test';
-import {startTestServer} from './support/server.js';
+import {startTestServer} from './support/app-server.js';
 
 let app;
 before(async () => { app = await startTestServer(); });
