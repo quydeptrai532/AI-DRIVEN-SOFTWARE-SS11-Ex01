@@ -1,0 +1,74 @@
+﻿
+> test
+> node --test
+
+TAP version 13
+# Subtest: T1: nß╗Öi dung chß╗ë c├│ dß║Ñu c├ích th├¼ bß╗ï tß╗½ chß╗æi
+ok 1 - T1: nß╗Öi dung chß╗ë c├│ dß║Ñu c├ích th├¼ bß╗ï tß╗½ chß╗æi
+  ---
+  duration_ms: 435.3394
+  type: 'test'
+  ...
+# Subtest: T2: nß╗Öi dung b├¼nh th╞░ß╗¥ng vß║½n ─æ╞░ß╗úc nhß║¡n
+ok 2 - T2: nß╗Öi dung b├¼nh th╞░ß╗¥ng vß║½n ─æ╞░ß╗úc nhß║¡n
+  ---
+  duration_ms: 19.3848
+  type: 'test'
+  ...
+# Subtest: ─æß║╖t ─æ╞░ß╗úc mß╗Öt lß╗ïch hß╗úp lß╗ç
+ok 3 - ─æß║╖t ─æ╞░ß╗úc mß╗Öt lß╗ïch hß╗úp lß╗ç
+  ---
+  duration_ms: 426.9838
+  type: 'test'
+  ...
+# Subtest: giß╗¥ kß║┐t th├║c kh├┤ng sau giß╗¥ bß║»t ─æß║ºu th├¼ bß╗ï tß╗½ chß╗æi
+ok 4 - giß╗¥ kß║┐t th├║c kh├┤ng sau giß╗¥ bß║»t ─æß║ºu th├¼ bß╗ï tß╗½ chß╗æi
+  ---
+  duration_ms: 19.0506
+  type: 'test'
+  ...
+# Subtest: ─æß║╖t chß╗ông giß╗¥ c├╣ng ph├▓ng bß╗ï tß╗½ chß╗æi
+ok 5 - ─æß║╖t chß╗ông giß╗¥ c├╣ng ph├▓ng bß╗ï tß╗½ chß╗æi
+  ---
+  duration_ms: 42.473
+  type: 'test'
+  ...
+# Subtest: hai lß╗ïch liß╗ün kß╗ü ─æß╗üu ─æ╞░ß╗úc nhß║¡n
+ok 6 - hai lß╗ïch liß╗ün kß╗ü ─æß╗üu ─æ╞░ß╗úc nhß║¡n
+  ---
+  duration_ms: 37.9255
+  type: 'test'
+  ...
+# Subtest: chuß╗ùi lß║╖p tr├╣ng mß╗Öt tuß║ºn th├¼ b├ío ng├áy tr├╣ng, ch╞░a l╞░u g├¼
+ok 7 - chuß╗ùi lß║╖p tr├╣ng mß╗Öt tuß║ºn th├¼ b├ío ng├áy tr├╣ng, ch╞░a l╞░u g├¼
+  ---
+  duration_ms: 36.0127
+  type: 'test'
+  ...
+# Subtest: ─æß║╖t lß║╖p 3 tuß║ºn tß║ío ─æ├║ng 3 buß╗òi c├ích nhau 7 ng├áy
+ok 8 - ─æß║╖t lß║╖p 3 tuß║ºn tß║ío ─æ├║ng 3 buß╗òi c├ích nhau 7 ng├áy
+  ---
+  duration_ms: 26.7557
+  type: 'test'
+  ...
+# Subtest: hß╗ºy lß╗ïch chß╗ë ─æß╗òi trß║íng th├íi, kh├┤ng x├│a d├▓ng
+ok 9 - hß╗ºy lß╗ïch chß╗ë ─æß╗òi trß║íng th├íi, kh├┤ng x├│a d├▓ng
+  ---
+  duration_ms: 47.8081
+  type: 'test'
+  ...
+# Subtest: hß╗ºy lß╗ïch kh├┤ng tß╗ôn tß║íi trß║ú 404
+ok 10 - hß╗ºy lß╗ïch kh├┤ng tß╗ôn tß║íi trß║ú 404
+  ---
+  duration_ms: 4.9383
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 929.5292

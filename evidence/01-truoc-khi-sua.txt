@@ -1,0 +1,90 @@
+﻿
+> test
+> node --test
+
+TAP version 13
+# node:internal/modules/esm/resolve:274
+#     throw new ERR_MODULE_NOT_FOUND(
+#           ^
+# Error [ERR_MODULE_NOT_FOUND]: Cannot find module 'D:\\Downloads\\BTVN\\ss11\\ex01\\tests\\support\\server.js' imported from D:\\Downloads\\BTVN\\ss11\\ex01\\tests\\blank-title.test.js
+#     at finalizeResolution (node:internal/modules/esm/resolve:274:11)
+#     at moduleResolve (node:internal/modules/esm/resolve:859:10)
+#     at defaultResolve (node:internal/modules/esm/resolve:983:11)
+#     at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:783:12)
+#     at \#cachedDefaultResolve (node:internal/modules/esm/loader:707:25)
+#     at ModuleLoader.resolve (node:internal/modules/esm/loader:690:38)
+#     at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:307:38)
+#     at ModuleJob._link (node:internal/modules/esm/module_job:183:49) {
+#   code: 'ERR_MODULE_NOT_FOUND',
+#   url: 'file:///D:/Downloads/BTVN/ss11/ex01/tests/support/server.js'
+# }
+# Node.js v22.18.0
+# Subtest: tests\\blank-title.test.js
+not ok 1 - tests\\blank-title.test.js
+  ---
+  duration_ms: 318.6789
+  type: 'test'
+  location: 'D:\\Downloads\\BTVN\\ss11\\ex01\\tests\\blank-title.test.js:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: ─æß║╖t ─æ╞░ß╗úc mß╗Öt lß╗ïch hß╗úp lß╗ç
+ok 2 - ─æß║╖t ─æ╞░ß╗úc mß╗Öt lß╗ïch hß╗úp lß╗ç
+  ---
+  duration_ms: 460.3108
+  type: 'test'
+  ...
+# Subtest: giß╗¥ kß║┐t th├║c kh├┤ng sau giß╗¥ bß║»t ─æß║ºu th├¼ bß╗ï tß╗½ chß╗æi
+ok 3 - giß╗¥ kß║┐t th├║c kh├┤ng sau giß╗¥ bß║»t ─æß║ºu th├¼ bß╗ï tß╗½ chß╗æi
+  ---
+  duration_ms: 7.3822
+  type: 'test'
+  ...
+# Subtest: ─æß║╖t chß╗ông giß╗¥ c├╣ng ph├▓ng bß╗ï tß╗½ chß╗æi
+ok 4 - ─æß║╖t chß╗ông giß╗¥ c├╣ng ph├▓ng bß╗ï tß╗½ chß╗æi
+  ---
+  duration_ms: 30.2532
+  type: 'test'
+  ...
+# Subtest: hai lß╗ïch liß╗ün kß╗ü ─æß╗üu ─æ╞░ß╗úc nhß║¡n
+ok 5 - hai lß╗ïch liß╗ün kß╗ü ─æß╗üu ─æ╞░ß╗úc nhß║¡n
+  ---
+  duration_ms: 41.5795
+  type: 'test'
+  ...
+# Subtest: chuß╗ùi lß║╖p tr├╣ng mß╗Öt tuß║ºn th├¼ b├ío ng├áy tr├╣ng, ch╞░a l╞░u g├¼
+ok 6 - chuß╗ùi lß║╖p tr├╣ng mß╗Öt tuß║ºn th├¼ b├ío ng├áy tr├╣ng, ch╞░a l╞░u g├¼
+  ---
+  duration_ms: 34.7936
+  type: 'test'
+  ...
+# Subtest: ─æß║╖t lß║╖p 3 tuß║ºn tß║ío ─æ├║ng 3 buß╗òi c├ích nhau 7 ng├áy
+ok 7 - ─æß║╖t lß║╖p 3 tuß║ºn tß║ío ─æ├║ng 3 buß╗òi c├ích nhau 7 ng├áy
+  ---
+  duration_ms: 19.5725
+  type: 'test'
+  ...
+# Subtest: hß╗ºy lß╗ïch chß╗ë ─æß╗òi trß║íng th├íi, kh├┤ng x├│a d├▓ng
+ok 8 - hß╗ºy lß╗ïch chß╗ë ─æß╗òi trß║íng th├íi, kh├┤ng x├│a d├▓ng
+  ---
+  duration_ms: 43.2607
+  type: 'test'
+  ...
+# Subtest: hß╗ºy lß╗ïch kh├┤ng tß╗ôn tß║íi trß║ú 404
+ok 9 - hß╗ºy lß╗ïch kh├┤ng tß╗ôn tß║íi trß║ú 404
+  ---
+  duration_ms: 5.5376
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 8
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1112.0278

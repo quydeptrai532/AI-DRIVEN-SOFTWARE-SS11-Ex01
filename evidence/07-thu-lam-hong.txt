@@ -1,0 +1,91 @@
+﻿
+> test
+> node --test
+
+TAP version 13
+# Subtest: T1: nß╗Öi dung chß╗ë c├│ dß║Ñu c├ích th├¼ bß╗ï tß╗½ chß╗æi
+not ok 1 - T1: nß╗Öi dung chß╗ë c├│ dß║Ñu c├ích th├¼ bß╗ï tß╗½ chß╗æi
+  ---
+  duration_ms: 490.1094
+  type: 'test'
+  location: 'D:\\Downloads\\BTVN\\ss11\\ex01\\tests\\blank-title.test.js:9:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    201 !== 400
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 400
+  actual: 201
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///D:/Downloads/BTVN/ss11/ex01/tests/blank-title.test.js:11:10)
+    process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    async Test.run (node:internal/test_runner/test:1054:7)
+    async startSubtestAfterBootstrap (node:internal/test_runner/harness:296:3)
+  ...
+# Subtest: T2: nß╗Öi dung b├¼nh th╞░ß╗¥ng vß║½n ─æ╞░ß╗úc nhß║¡n
+ok 2 - T2: nß╗Öi dung b├¼nh th╞░ß╗¥ng vß║½n ─æ╞░ß╗úc nhß║¡n
+  ---
+  duration_ms: 22.4863
+  type: 'test'
+  ...
+# Subtest: ─æß║╖t ─æ╞░ß╗úc mß╗Öt lß╗ïch hß╗úp lß╗ç
+ok 3 - ─æß║╖t ─æ╞░ß╗úc mß╗Öt lß╗ïch hß╗úp lß╗ç
+  ---
+  duration_ms: 477.68
+  type: 'test'
+  ...
+# Subtest: giß╗¥ kß║┐t th├║c kh├┤ng sau giß╗¥ bß║»t ─æß║ºu th├¼ bß╗ï tß╗½ chß╗æi
+ok 4 - giß╗¥ kß║┐t th├║c kh├┤ng sau giß╗¥ bß║»t ─æß║ºu th├¼ bß╗ï tß╗½ chß╗æi
+  ---
+  duration_ms: 12.3601
+  type: 'test'
+  ...
+# Subtest: ─æß║╖t chß╗ông giß╗¥ c├╣ng ph├▓ng bß╗ï tß╗½ chß╗æi
+ok 5 - ─æß║╖t chß╗ông giß╗¥ c├╣ng ph├▓ng bß╗ï tß╗½ chß╗æi
+  ---
+  duration_ms: 33.5527
+  type: 'test'
+  ...
+# Subtest: hai lß╗ïch liß╗ün kß╗ü ─æß╗üu ─æ╞░ß╗úc nhß║¡n
+ok 6 - hai lß╗ïch liß╗ün kß╗ü ─æß╗üu ─æ╞░ß╗úc nhß║¡n
+  ---
+  duration_ms: 32.8639
+  type: 'test'
+  ...
+# Subtest: chuß╗ùi lß║╖p tr├╣ng mß╗Öt tuß║ºn th├¼ b├ío ng├áy tr├╣ng, ch╞░a l╞░u g├¼
+ok 7 - chuß╗ùi lß║╖p tr├╣ng mß╗Öt tuß║ºn th├¼ b├ío ng├áy tr├╣ng, ch╞░a l╞░u g├¼
+  ---
+  duration_ms: 33.4988
+  type: 'test'
+  ...
+# Subtest: ─æß║╖t lß║╖p 3 tuß║ºn tß║ío ─æ├║ng 3 buß╗òi c├ích nhau 7 ng├áy
+ok 8 - ─æß║╖t lß║╖p 3 tuß║ºn tß║ío ─æ├║ng 3 buß╗òi c├ích nhau 7 ng├áy
+  ---
+  duration_ms: 21.2506
+  type: 'test'
+  ...
+# Subtest: hß╗ºy lß╗ïch chß╗ë ─æß╗òi trß║íng th├íi, kh├┤ng x├│a d├▓ng
+ok 9 - hß╗ºy lß╗ïch chß╗ë ─æß╗òi trß║íng th├íi, kh├┤ng x├│a d├▓ng
+  ---
+  duration_ms: 45.3066
+  type: 'test'
+  ...
+# Subtest: hß╗ºy lß╗ïch kh├┤ng tß╗ôn tß║íi trß║ú 404
+ok 10 - hß╗ºy lß╗ïch kh├┤ng tß╗ôn tß║íi trß║ú 404
+  ---
+  duration_ms: 5.1239
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 9
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 964.807
